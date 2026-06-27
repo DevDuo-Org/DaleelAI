@@ -1,0 +1,173 @@
+Daleel AI Campaign Guidelines
+
+Updated — June 14, 2026
+
+Content Format
+
+The format is a UGC reaction stitch. Three components:
+
+Reaction clip (provided). Short, exaggerated face reactions from our UGC creators. Pick one from the Google Drive folder linked below.
+
+Hook overlay. On-screen text using one of the approved hook templates below.
+
+App demo (you record). Immediately after the reaction cuts, the video flips to you using the Daleel app.
+
+📁 Reaction folder: https://drive.google.com/drive/folders/1-XBk2wkmhG-RcC19j2ZFnxNgicEg8hn2?usp=sharing
+
+Recording the App Demo
+
+Use a second device to film yourself using the Daleel app on your phone. The camera captures the phone screen as you use the app — your hands, your phone, the app in action. Do not screen-record. A walkthrough of how to set this up is in the tutorial below. ad we have also provided videos for you to reuse if you do not have access to a second device
+
+https://drive.google.com/drive/folders/174qMTQ6L4Fc9B-b2cEAtB05fSk2DrlhR
+
+please use good lightning and a good camera here or you can use the ready-made videos as we mentioned above.
+
+The Two Features to Showcase
+
+Pick one feature per video. Make videos covering both — both are being tested.
+
+Feature 1 — Daleel as an Islamic chat. Open Daleel, type a question into the chat (like you would in ChatGPT), and show it returning an answer with sourced references.
+
+Feature 2 — Hadith / video verification. Take a video from social media making a claim about a hadith or Islamic ruling, copy the link, paste it into Daleel's chat. The app verifies whether the hadith is sahih and surfaces the sources.
+
+Audio — Nasheed Only
+
+Nasheed in the background. No music. Nasheed (vocals only, no instruments) is mandatory. Music of any kind — instrumental, vocal-with-instruments, anything — is grounds for rejection.
+
+Format Tutorial
+
+A full walkthrough — sourcing the reaction, layering the hook, recording the app demo with a second device, picking the feature, choosing the nasheed — is here:
+
+🎥 Tutorial: https://www.loom.com/share/7c5e777c4f6944ff9d302a69c8acfc1f
+
+Required viewing. If your video does not match the structure shown in the Loom, it gets rejected.
+
+Hook System
+
+Use one of the approved hook templates below as the opening on-screen text. You may iterate in the same style, same energy, and same boundaries — but if you are unsure, use the templates exactly as written.
+
+Approved Hook Templates
+
+Scholars & teachers
+
+"I wish I could kiss the forehead of the sheikh that showed me this"
+
+"I wish I could kiss the forehead of the imam that showed me this"
+
+"I wish I could kiss the forehead of the ustadh that showed me this"
+
+"I wish I could kiss the forehead of the mufti that showed me this"
+
+"I wish I could kiss the forehead of the qari that showed me this"
+
+"I wish I could kiss the forehead of the hafiz that showed me this"
+
+"I wish I could kiss the hand of the sheikh that showed me this"
+
+Family
+
+"I wish I could hug the brother that showed me this"
+
+"I wish I could kiss my mother's forehead for showing me this"
+
+"I wish I could kiss my father's forehead for showing me this"
+
+"I wish I could hug my dad for showing me this"
+
+"I wish I could kiss my grandfather's forehead for showing me this"
+
+"I wish I could kiss my grandmother's forehead for showing me this"
+
+Hard Rules on Hooks
+
+Hooks that will be rejected:
+
+❌ Hooks implying inappropriate physical contact across genders or inappropriate in genereal (e.g., "kiss the sister…")
+
+❌ Hooks implying inappropriate same-gender contact (e.g., "kiss the brother…" — use "hug the brother" instead)
+
+❌ Anything that compromises Islamic values
+
+Penalties:
+
+First offense: video rejected, no payout
+
+Repeat offense: account banned from the campaign
+
+When in doubt, use the approved templates verbatim.
+
+App Integration & Promo Code
+
+🔑 Promo Code: DALEELFREE3
+
+This code is for clippers only — do not share it publicly, in your videos, or with the audience. It exists so you can use the app to make content. The audience downloads the app normally.
+
+After signing in: Before using the promo code you will be asked to review the app. Do so in order to continue the onboarding process and then use the promo code.
+
+The app must appear immediately after the reaction ends. Reactions are short by design — once the face reaction cuts, the video flips straight to the app demo. No padding between the reaction and the app.
+
+App must be demonstrated by recording yourself using it with a second device (see Content Format above) — showcasing one of the two features (chat or verification) in the FIRST 15 seconds of the video (MUST MUST MUST)
+
+Improper integration = rejected video, no exceptions.
+
+Posting requirements:
+
+The niche of the account you post from must be islamic
+
+
+
+Must this link in bio
+
+https://onelink.to/rxz9rs
+
+
+
+Tag @daleel.ai in the video description of each video
+
+App Review Requirement
+
+Before any of your video submissions will be accepted, you must leave a 5-star review on the Daleel app and send a screenshot of your review in the support chat.
+
+Requirements for the review:
+
+The review must be 5 stars
+
+The written review must be credible and put effort into — write something genuine about your experience with the app
+
+No low-effort reviews — single words like "nice", "good", emoji-only reviews, or generic one-liners will NOT count and your submissions will not be approved
+
+The screenshot must clearly show the review under your account on the App Store or Play Store
+
+Once your review screenshot is sent and confirmed in the support chat, your submissions are eligible for approval. Without this, no videos will be accepted regardless of performance.
+
+Submission Rules
+
+Videos must be submitted within 30 minutes of going live on the platform
+
+Anything submitted after the 30-minute mark will not be accepted — no exceptions
+
+Submissions must include demographic screenshot/screen recording from platform analytics confirming Tier 1 audience percentage (we will ask for this in the support chats)
+
+App review screenshot must be submitted in the support chat before any video submissions are accepted (see App Review Requirement above)
+
+Each video submitted on each platform = separate submission
+
+Additional Rejection Triggers
+
+A video will be rejected if it:
+
+Does not use the UGC reaction stitch format shown in the tutorial
+
+Uses screen recording instead of a second-device recording of the app demo
+
+Uses an unapproved or boundary-breaking hook
+
+Has any audio other than nasheed (silence, music, instrumentals)
+
+Does not showcase one of the two approved features
+
+Has padding or filler between the reaction and the app demo
+
+
+
+Note: Guidelines are subject to change. Any updates will be posted in announcements, and it is your responsibility to keep up with the latest version. these are the complete guidlines and videos tell us th eproces so could u teel me th eplan how to do it so it could submiy it 

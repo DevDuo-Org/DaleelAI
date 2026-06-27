@@ -1,0 +1,119 @@
+[
+  {
+    "id": "1",
+    "feature": "chat",
+    "hook": "I wish I could kiss the forehead of the sheikh that showed me this",
+    "reaction": "assets/reactions/A 1.MP4",
+    "demo": "assets/app-demos/10.mp4",
+    "nasheed": "assets/nasheed/nasheed_1.mp3",
+    "variant": "open"
+  },
+  {
+    "id": "2",
+    "feature": "verify",
+    "hook": "I wish I could hug the brother that showed me this",
+    "reaction": "assets/reactions/A 2.MP4",
+    "demo": "assets/app-demos/11.mp4",
+    "nasheed": "assets/nasheed/nasheed_2.mp3",
+    "variant": "card"
+  },
+  {
+    "id": "3",
+    "feature": "chat",
+    "hook": "I wish I could kiss my mother's forehead for showing me this",
+    "reaction": "assets/reactions/A 8.MP4",
+    "demo": "assets/app-demos/12.mp4",
+    "nasheed": "assets/nasheed/nasheed_3.mp3",
+    "variant": "open"
+  },
+  {
+    "id": "4",
+    "feature": "verify",
+    "hook": "I wish I could kiss the forehead of the imam that showed me this",
+    "reaction": "assets/reactions/A 9.MP4",
+    "demo": "assets/app-demos/13.mp4",
+    "nasheed": "assets/nasheed/nasheed_4.mp3",
+    "variant": "card"
+  },
+  {
+    "id": "5",
+    "feature": "chat",
+    "hook": "I wish I could hug my dad for showing me this",
+    "reaction": "assets/reactions/A 3.MP4",
+    "demo": "assets/app-demos/14.mp4",
+    "nasheed": "assets/nasheed/nasheed_5.mp3",
+    "variant": "open"
+  },
+  {
+    "id": "6",
+    "feature": "verify",
+    "hook": "I wish I could kiss the forehead of the ustadh that showed me this",
+    "reaction": "assets/reactions/A 4.MP4",
+    "demo": "assets/app-demos/1.mov",
+    "nasheed": "assets/nasheed/nasheed_1.mp3",
+    "variant": "open"
+  },
+  {
+    "id": "7",
+    "feature": "chat",
+    "hook": "I wish I could kiss the forehead of the mufti that showed me this",
+    "reaction": "assets/reactions/A 5.MP4",
+    "demo": "assets/app-demos/2.mov",
+    "nasheed": "assets/nasheed/nasheed_2.mp3",
+    "variant": "card"
+  },
+  {
+    "id": "8",
+    "feature": "verify",
+    "hook": "I wish I could kiss the forehead of the qari that showed me this",
+    "reaction": "assets/reactions/A 6.MP4",
+    "demo": "assets/app-demos/3.mov",
+    "nasheed": "assets/nasheed/nasheed_3.mp3",
+    "variant": "open"
+  },
+  {
+    "id": "9",
+    "feature": "chat",
+    "hook": "I wish I could kiss the forehead of the hafiz that showed me this",
+    "reaction": "assets/reactions/A 7.MP4",
+    "demo": "assets/app-demos/4.mov",
+    "nasheed": "assets/nasheed/nasheed_4.mp3",
+    "variant": "card"
+  },
+  {
+    "id": "10",
+    "feature": "verify",
+    "hook": "I wish I could kiss the hand of the sheikh that showed me this",
+    "reaction": "assets/reactions/A 10.MP4",
+    "demo": "assets/app-demos/5.mov",
+    "nasheed": "assets/nasheed/nasheed_5.mp3",
+    "variant": "open"
+  },
+  {
+    "id": "11",
+    "feature": "chat",
+    "hook": "I wish I could kiss my father's forehead for showing me this",
+    "reaction": "assets/reactions/B 18.mov",
+    "demo": "assets/app-demos/6.mov",
+    "nasheed": "assets/nasheed/nasheed_1.mp3",
+    "variant": "card"
+  },
+  {
+    "id": "12",
+    "feature": "verify",
+    "hook": "I wish I could kiss my grandfather's forehead for showing me this",
+    "reaction": "assets/reactions/B 19.mov",
+    "demo": "assets/app-demos/7.mov",
+    "nasheed": "assets/nasheed/nasheed_2.mp3",
+    "variant": "open"
+  },
+  {
+    "id": "13",
+    "feature": "chat",
+    "hook": "I wish I could kiss my grandmother's forehead for showing me this",
+    "reaction": "assets/reactions/B 20.mov",
+    "demo": "assets/app-demos/15.mp4",
+    "nasheed": "assets/nasheed/nasheed_3.mp3",
+    "variant": "card"
+  }
+]

@@ -1,0 +1,27 @@
+# Node dependencies
+node_modules/
+**/node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build and output directories
+dist/
+build/tmp/
+out/
+videos/
+
+# Env files
+.env
+.env.*
+
+# Large instructional video files in root
+*Start Here*
+*How to make clips*
+*how to submit clips*
+*How To Target USA_UK tiktok*
+test.mp4
+
+# Large raw video assets (input demos, exceeding GitHub's 100MB limit)
+assets/app-demos/
